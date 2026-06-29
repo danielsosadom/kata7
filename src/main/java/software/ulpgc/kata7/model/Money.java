@@ -1,4 +1,4 @@
-package software.ulpgc.moneycalculator.model;
+package software.ulpgc.kata7.model;
 
 public record Money(double amount, Currency currency) {
     @Override

@@ -1,8 +1,8 @@
-package software.ulpgc.moneycalculator.ui.swing;
+package software.ulpgc.kata7.ui.swing;
 
-import software.ulpgc.moneycalculator.model.Currency;
-import software.ulpgc.moneycalculator.model.Money;
-import software.ulpgc.moneycalculator.ui.MoneyDialog;
+import software.ulpgc.kata7.model.Currency;
+import software.ulpgc.kata7.model.Money;
+import software.ulpgc.kata7.ui.MoneyDialog;
 
 import javax.swing.*;
 import java.text.NumberFormat;

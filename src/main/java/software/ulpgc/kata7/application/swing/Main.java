@@ -1,10 +1,10 @@
-package software.ulpgc.moneycalculator.application.swing;
+package software.ulpgc.kata7.application.swing;
 
-import software.ulpgc.moneycalculator.application.WebService;
-import software.ulpgc.moneycalculator.control.ExchangeMoneyCommand;
-import software.ulpgc.moneycalculator.io.ExchangeRateLoader;
-import software.ulpgc.moneycalculator.model.Currency;
-import software.ulpgc.moneycalculator.ui.swing.SwingMainFrame;
+import software.ulpgc.kata7.application.WebService;
+import software.ulpgc.kata7.control.ExchangeMoneyCommand;
+import software.ulpgc.kata7.io.ExchangeRateLoader;
+import software.ulpgc.kata7.model.Currency;
+import software.ulpgc.kata7.ui.swing.SwingMainFrame;
 
 import java.util.List;
 

@@ -1,8 +1,8 @@
-package software.ulpgc.moneycalculator.application.mock;
+package software.ulpgc.kata7.application.mock;
 
-import software.ulpgc.moneycalculator.application.WebService;
-import software.ulpgc.moneycalculator.model.Currency;
-import software.ulpgc.moneycalculator.model.ExchangeRate;
+import software.ulpgc.kata7.application.WebService;
+import software.ulpgc.kata7.model.Currency;
+import software.ulpgc.kata7.model.ExchangeRate;
 
 import java.io.IOException;
 import java.util.List;

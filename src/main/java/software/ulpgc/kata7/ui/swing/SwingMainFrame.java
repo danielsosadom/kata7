@@ -1,10 +1,10 @@
-package software.ulpgc.moneycalculator.ui.swing;
+package software.ulpgc.kata7.ui.swing;
 
-import software.ulpgc.moneycalculator.control.Command;
-import software.ulpgc.moneycalculator.model.Currency;
-import software.ulpgc.moneycalculator.ui.CurrencyDialog;
-import software.ulpgc.moneycalculator.ui.MoneyDialog;
-import software.ulpgc.moneycalculator.ui.MoneyDisplay;
+import software.ulpgc.kata7.control.Command;
+import software.ulpgc.kata7.model.Currency;
+import software.ulpgc.kata7.ui.CurrencyDialog;
+import software.ulpgc.kata7.ui.MoneyDialog;
+import software.ulpgc.kata7.ui.MoneyDisplay;
 
 import javax.swing.*;
 import java.awt.*;

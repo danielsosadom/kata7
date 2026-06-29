@@ -1,4 +1,4 @@
-package software.ulpgc.moneycalculator.model;
+package software.ulpgc.kata7.model;
 
 import java.time.LocalDate;
 

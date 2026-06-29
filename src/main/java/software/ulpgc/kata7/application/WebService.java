@@ -1,11 +1,11 @@
-package software.ulpgc.moneycalculator.application;
+package software.ulpgc.kata7.application;
 
 import com.google.gson.Gson;
 import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
-import software.ulpgc.moneycalculator.model.Currency;
-import software.ulpgc.moneycalculator.model.ExchangeRate;
+import software.ulpgc.kata7.model.Currency;
+import software.ulpgc.kata7.model.ExchangeRate;
 
 import java.io.BufferedInputStream;
 import java.io.IOException;
@@ -20,7 +20,7 @@ public class WebService {
     private static final String ApiKey = "aeb1cd5ef6081142040d717f";
     private static final String ApiUrl = "https://v6.exchangerate-api.com/v6/API-KEY/".replace("API-KEY", ApiKey);
 
-    public static class CurrencyLoader implements software.ulpgc.moneycalculator.io.CurrencyLoader {
+    public static class CurrencyLoader implements software.ulpgc.kata7.io.CurrencyLoader {
 
         @Override
         public List<Currency> loadAll() {
@@ -77,7 +77,7 @@ public class WebService {
         }
     }
 
-    public static class ExchangeRateLoader implements software.ulpgc.moneycalculator.io.ExchangeRateLoader {
+    public static class ExchangeRateLoader implements software.ulpgc.kata7.io.ExchangeRateLoader {
         @Override
         public ExchangeRate load(Currency from, Currency to) {
             try {
